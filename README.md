@@ -11,14 +11,14 @@ wahjora/
 
 ## Open it
 
-Double-click `index.html`. Everything works offline except fonts and GSAP (loaded from CDN).
+Double-click `index.html`. Everything works offline except fonts (loaded from Google Fonts).
 "Ask Wahj" uses its built-in assistant when there's no server.
 
 ## Pages (hash routes, shareable links)
 
 | Route | Page |
 |---|---|
-| `#/` | Home: WebGL glow hero, stats, scroll-pinned process, services, work, clients, ROI estimator, FAQ |
+| `#/` | Home: animated-glow hero, stats, scroll-pinned process, services, work, clients, ROI estimator, FAQ |
 | `#/services?s=2` | Services (accordion, opens service 3) |
 | `#/pricing` | Packages, monthly/quarterly toggle, comparison table |
 | `#/work?ind=realestate` · `#/work/1` | Case studies (filter) · case study pop-up |
