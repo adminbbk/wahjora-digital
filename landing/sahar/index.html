@@ -216,7 +216,7 @@ const sizes = [...document.querySelectorAll('.sizes button')], wa = document.get
 function setSize(b) {
   sizes.forEach(x => x.setAttribute('aria-pressed', x === b));
   const s = b.textContent; wa.textContent = 'Order size ' + s + ' on WhatsApp';
-  wa.href = 'https://wa.me/971501657013?text=' + encodeURIComponent('Hi Sahar, I would like to order size ' + s + '. (Enquiry from the Sahar concept page by Wahjora Digital)');
+  wa.href = 'https://wa.me/971501788261?text=' + encodeURIComponent('Hi Sahar, I would like to order size ' + s + '. (Enquiry from the Sahar concept page by Wahjora Digital)');
 }
 sizes.forEach(b => b.addEventListener('click', () => setSize(b))); setSize(sizes[1]);
 </script>

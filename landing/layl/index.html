@@ -206,7 +206,7 @@ const opts = [...document.querySelectorAll('.opt')], wa = document.getElementByI
 function pick(o) {
   opts.forEach(x => x.setAttribute('aria-pressed', x === o)); vial.dataset.v = o.dataset.v;
   wa.textContent = 'Order ' + o.dataset.name + ' on WhatsApp';
-  wa.href = 'https://wa.me/971501657013?text=' + encodeURIComponent('Hi LAYL, I would like to order ' + o.dataset.name + ' (50 ml). (Enquiry from the LAYL concept page by Wahjora Digital)');
+  wa.href = 'https://wa.me/971501788261?text=' + encodeURIComponent('Hi LAYL, I would like to order ' + o.dataset.name + ' (50 ml). (Enquiry from the LAYL concept page by Wahjora Digital)');
 }
 opts.forEach(o => o.addEventListener('click', () => pick(o))); pick(opts[0]);
 </script>
