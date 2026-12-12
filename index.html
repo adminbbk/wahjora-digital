@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>WAHJORA Digital · AI creative studio in Dubai</title>
 <meta name="description" content="AI-first creative studio in Dubai. Cinematic AI ad films, bilingual Arabic & English content and social media for UAE brands, delivered in days.">
-<link rel="canonical" href="https://wahjora.ae/">
-<link rel="alternate" hreflang="en" href="https://wahjora.ae/">
-<link rel="alternate" hreflang="ar" href="https://wahjora.ae/#/ar/">
-<link rel="alternate" hreflang="x-default" href="https://wahjora.ae/">
+<link rel="canonical" href="https://adminbbk.github.io/wahjora-digital/">
+<link rel="alternate" hreflang="en" href="https://adminbbk.github.io/wahjora-digital/">
+<link rel="alternate" hreflang="ar" href="https://adminbbk.github.io/wahjora-digital/#/ar/">
+<link rel="alternate" hreflang="x-default" href="https://adminbbk.github.io/wahjora-digital/">
 <meta name="theme-color" content="#08080a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WAHJORA Digital">
 <meta property="og:title" content="WAHJORA Digital · AI creative studio in Dubai">
 <meta property="og:description" content="Cinematic AI ad films and bilingual social content for UAE brands, ready in 72 hours.">
-<meta property="og:url" content="https://wahjora.ae/">
+<meta property="og:url" content="https://adminbbk.github.io/wahjora-digital/">
 <meta property="og:locale" content="en_AE">
 <meta property="og:locale:alternate" content="ar_AE">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@400;500&family=Noto+Kufi+Arabic:wght@400..800&family=Syne:wght@400..800&display=swap">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://wahjora.ae/#studio","name":"WAHJORA Digital","alternateName":"وهجورة ديجيتال","url":"https://wahjora.ae/","founder":{"@type":"Person","name":"Sameer Shah"},"description":"AI-first creative studio in Dubai: AI ad films, bilingual content and social media for UAE brands.","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"areaServed":["United Arab Emirates","GCC"],"knowsLanguage":["en","ar"],"telephone":"+971501657013","sameAs":["https://www.instagram.com/wahjora.digital/"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://adminbbk.github.io/wahjora-digital/#studio","name":"WAHJORA Digital","alternateName":"وهجورة ديجيتال","url":"https://adminbbk.github.io/wahjora-digital/","founder":{"@type":"Person","name":"Sameer Shah"},"description":"AI-first creative studio in Dubai: AI ad films, bilingual content and social media for UAE brands.","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"areaServed":["United Arab Emirates","GCC"],"knowsLanguage":["en","ar"],"telephone":"+971501657013","sameAs":["https://www.instagram.com/wahjora.digital/"]}
 </script>
 <style>
 :root{
@@ -714,7 +714,7 @@ document.addEventListener('DOMContentLoaded', () => {
    CONFIG — replace these placeholders with real details before launch
    ================================================================ */
 const CONFIG = {
-  email: 'hello@wahjora.ae',
+  email: '',                     // add a studio email here when you have one; empty = hidden, form goes to WhatsApp
   phone: '+971 50 165 7013',
   whatsapp: '971501657013',      // digits only, country code first, no "+"
   formEndpoint: '',              // e.g. 'https://formspree.io/f/xxxxxxx' — empty = opens an email draft instead
@@ -722,9 +722,7 @@ const CONFIG = {
   chatEndpoint: /^https?:$/.test(location.protocol) ? '/api/chat' : '', // falls back to the built-in assistant if unreachable
   socials: {
     instagram: 'https://www.instagram.com/wahjora.digital/',
-    tiktok: 'https://www.tiktok.com/',
-    snapchat: 'https://www.snapchat.com/',
-    linkedin: 'https://www.linkedin.com/'
+    linkedin: 'https://www.linkedin.com/in/sameer-shah-972863352/'
   }
 };
 
@@ -756,7 +754,8 @@ const T = {
   discuss:'Discuss this service', timeline:'Typical timeline', deliver:'What you get', seeCase:'See our reels',
   priceEyebrow:'Pricing', priceTitle:'Packages', priceSub:'Start with one film, or keep your feed fresh every month. No long contracts.',
   monthly:'Monthly', quarterly:'Quarterly · save 10%', perMo:'/ month', from:'from', mostChosen:'Most chosen', choose:'Choose',
-  vat:'All prices in UAE dirhams. Ad spend, if you run ads, is paid by you directly to the platform.', cmpTitle:'Compare packages', feature:'Feature',
+  vat:'Film prices are in UAE dirhams. Ad spend, if you run ads, is paid by you directly to the platform.',
+  plansEyebrow:'Monthly plans', plansTitle:'Your socials, fully handled', plansSub:'We run your accounts end to end: brand identity, product catalogs, reels, posts and ads, so you can focus on your business.', plansNote:'Monthly plans are priced in Indian rupees. No setup fee · cancel anytime · 10% off when you pay 3 months upfront. Ad budget is paid directly to Meta or TikTok.', addonsTitle:'One-time add-ons', planWa:p=>`Hi WAHJORA, I’d like to talk about the ${p} plan.`, cmpTitle:'Compare packages', feature:'Feature',
   workEyebrow:'Case studies', workTitle:'Work that moved the numbers',
   reelsEyebrow:'Studio reels', reelsTitle:'Fresh from the studio', reelsSub:'Concept films we made for UAE moments, with AI visuals, original music and hand-built edits. Every one is labelled as AI on Instagram.', reelsTag:'Concept', reelsNote:'Concept work: brands and people shown are AI-generated and not real clients.', seeIg:'Watch on Instagram', webEyebrow:'Motion landing pages', webTitle:'Landing pages your product lives in', webSub:'Three concept brands, three different worlds. Each product was filmed with AI and turns as you scroll, with 4K photography, depth parallax and cards you can flip. Open them and play.', openLive:'Open live page', heroReels:'Watch our latest AI films', 
   brief:'The brief', did:'What we did', platforms:'Platforms', prev:'Previous', next:'Next', similar:'Start a similar project',
@@ -770,13 +769,13 @@ const T = {
   steps:['Goals','Budget','Details'], stepOf:(n)=>`Step ${n} of 3`,
   qGoals:'What do you want social to do for you?', qBudget:'Monthly budget, excluding ad spend', qDetails:'Your details',
   goals:['Brand awareness','Leads & sales','Launch a product','Grow followers','Influencer campaign'],
-  budgets:['Under AED 10,000','AED 10,000 – 20,000','AED 20,000 – 40,000','AED 40,000+'],
+  budgets:['Under AED 1,000','AED 1,000 – 3,000','AED 3,000 – 6,000','AED 6,000+'],
   fName:'Full name', fCompany:'Company', fEmail:'Work email', fPhone:'Phone', fSlot:'Pick a call time (GST)',
   eGoals:'Pick at least one goal.', eBudget:'Pick a budget range.', eName:'Enter your name.', eEmail:'Enter a valid email.',
   ePhone:'Enter a phone number with at least 9 digits.', eSlot:'Pick a call time.', eSubmit:'We couldn’t send that. Try again, or message us on WhatsApp.',
   nextL:'Next', send:'Send request', sending:'Sending…', back:'Back', sentTitle:'Request received', another:'Send another request',
-  sentBody:(n,s,e)=>`Thanks, ${n}. We’ll call you on ${s}. A confirmation is on its way to ${e}.`,
-  newsTitle:'Monthly notes on Gulf social', subscribe:'Subscribe', subscribed:'You’re on the list. First issue lands next month.', newsErr:'Enter a valid email.',
+  sentBody:(n,s,e)=>`Thanks, ${n}. Your request opened in WhatsApp: press Send there and we’ll confirm your call for ${s}.`,
+  newsTitle:'See new work first on Instagram', igCta:'Follow @wahjora.digital', subscribe:'Subscribe', subscribed:'You’re on the list. First issue lands next month.', newsErr:'Enter a valid email.',
   follow:'Follow', reach:'Reach us', licence:'WAHJORA Digital · Dubai, UAE', copyright:'© 2026 WAHJORA Digital',
   askWahj:'Ask Wahj', greet:'Hi, I’m Wahj. Ask me about our services, pricing or past work, in English or Arabic.',
   chatPh:'Type a question…', send2:'Send', typing:'Wahj is typing', opened:'Opened',
@@ -821,7 +820,8 @@ const T = {
   discuss:'ناقش هذه الخدمة', timeline:'المدة المعتادة', deliver:'ما تحصل عليه', seeCase:'شاهد أعمالنا',
   priceEyebrow:'الأسعار', priceTitle:'الباقات', priceSub:'ابدأ بفيلم واحد، أو حافظ على تجدد حسابك كل شهر. بلا عقود طويلة.',
   monthly:'شهري', quarterly:'ربع سنوي · وفّر 10%', perMo:'/ شهريًا', from:'يبدأ من', mostChosen:'الأكثر اختيارًا', choose:'اختر',
-  vat:'جميع الأسعار بالدرهم الإماراتي. إن كنت تدير إعلانات، تدفع ميزانيتها مباشرة للمنصة.', cmpTitle:'قارن بين الباقات', feature:'الميزة',
+  vat:'أسعار الأفلام بالدرهم الإماراتي. إن كنت تدير إعلانات، تدفع ميزانيتها مباشرة للمنصة.',
+  plansEyebrow:'الخطط الشهرية', plansTitle:'حساباتك بالكامل علينا', plansSub:'ندير حساباتك من البداية للنهاية: الهوية البصرية وكتالوج المنتجات والريلز والمنشورات والإعلانات، لتتفرغ لعملك.', plansNote:'أسعار الخطط الشهرية بالروبية الهندية. بلا رسوم إعداد · إلغاء في أي وقت · خصم 10% عند الدفع لثلاثة أشهر مقدمًا. ميزانية الإعلانات تُدفع مباشرة لميتا أو تيك توك.', addonsTitle:'إضافات لمرة واحدة', planWa:p=>`مرحبًا وهجورة، أود التحدث عن خطة ${p}.`, cmpTitle:'قارن بين الباقات', feature:'الميزة',
   workEyebrow:'دراسات الحالة', workTitle:'أعمال حرّكت الأرقام',
   reelsEyebrow:'ريلز الاستوديو', reelsTitle:'جديد الاستوديو', reelsSub:'أفلام مفاهيمية صنعناها لمناسبات الإمارات بصور الذكاء الاصطناعي وموسيقى أصلية ومونتاج يدوي. كل واحد منها موسوم كمحتوى ذكاء اصطناعي على إنستغرام.', reelsTag:'مفهوم', reelsNote:'أعمال مفاهيمية: العلامات والأشخاص المعروضون مولّدون بالذكاء الاصطناعي وليسوا عملاء حقيقيين.', seeIg:'شاهد على إنستغرام', webEyebrow:'صفحات هبوط متحركة', webTitle:'صفحات يعيش فيها منتجك', webSub:'ثلاث علامات مفاهيمية وثلاثة عوالم مختلفة. صُوّر كل منتج بالذكاء الاصطناعي ويدور مع التمرير، مع صور بدقة 4K وعمق متحرك وبطاقات تقلبها. افتحها وجرّبها.', openLive:'افتح الصفحة', heroReels:'شاهد أحدث أفلامنا بالذكاء الاصطناعي', 
   brief:'المطلوب', did:'ما قمنا به', platforms:'المنصات', prev:'السابق', next:'التالي', similar:'ابدأ مشروعًا مشابهًا',
@@ -835,13 +835,13 @@ const T = {
   steps:['الأهداف','الميزانية','التفاصيل'], stepOf:(n)=>`الخطوة ${n} من 3`,
   qGoals:'ماذا تريد أن يحقق لك التواصل الاجتماعي؟', qBudget:'الميزانية الشهرية، دون الإعلانات', qDetails:'بياناتك',
   goals:['الوعي بالعلامة','عملاء ومبيعات','إطلاق منتج','زيادة المتابعين','حملة مؤثرين'],
-  budgets:['أقل من 10,000 درهم','10,000 – 20,000 درهم','20,000 – 40,000 درهم','أكثر من 40,000 درهم'],
+  budgets:['أقل من 1,000 درهم','1,000 – 3,000 درهم','3,000 – 6,000 درهم','أكثر من 6,000 درهم'],
   fName:'الاسم الكامل', fCompany:'الشركة', fEmail:'البريد الإلكتروني للعمل', fPhone:'رقم الهاتف', fSlot:'اختر موعد المكالمة (بتوقيت الخليج)',
   eGoals:'اختر هدفًا واحدًا على الأقل.', eBudget:'اختر نطاق الميزانية.', eName:'أدخل اسمك.', eEmail:'أدخل بريدًا إلكترونيًا صحيحًا.',
   ePhone:'أدخل رقم هاتف من 9 أرقام على الأقل.', eSlot:'اختر موعدًا للمكالمة.', eSubmit:'تعذّر الإرسال. حاول مرة أخرى أو راسلنا على واتساب.',
   nextL:'التالي', send:'أرسل الطلب', sending:'جارٍ الإرسال…', back:'رجوع', sentTitle:'تم استلام طلبك', another:'أرسل طلبًا آخر',
-  sentBody:(n,s,e)=>`شكرًا ${n}. سنتصل بك يوم ${s}. أرسلنا تأكيدًا إلى ${e}.`,
-  newsTitle:'ملاحظات شهرية عن التواصل في الخليج', subscribe:'اشترك', subscribed:'تم تسجيلك. يصلك العدد الأول الشهر القادم.', newsErr:'أدخل بريدًا إلكترونيًا صحيحًا.',
+  sentBody:(n,s,e)=>`شكرًا ${n}. فُتح طلبك في واتساب: اضغط إرسال هناك وسنؤكد مكالمتك يوم ${s}.`,
+  newsTitle:'شاهد أعمالنا الجديدة أولًا على إنستغرام', igCta:'تابع @wahjora.digital', subscribe:'اشترك', subscribed:'تم تسجيلك. يصلك العدد الأول الشهر القادم.', newsErr:'أدخل بريدًا إلكترونيًا صحيحًا.',
   follow:'تابعنا', reach:'تواصل معنا', licence:'وهجورة ديجيتال · دبي، الإمارات', copyright:'© 2026 وهجورة ديجيتال',
   askWahj:'اسأل وهج', greet:'مرحبًا، أنا وهج. اسألني عن خدماتنا أو أسعارنا أو أعمالنا السابقة، بالعربية أو الإنجليزية.',
   chatPh:'اكتب سؤالك…', send2:'إرسال', typing:'وهج يكتب', opened:'تم فتح',
@@ -894,6 +894,22 @@ const TIERS = [
 ];
 
 /* true = included, false = not included, string = value */
+/* Monthly account-management plans, priced in Indian rupees as Sam set them (Nov 2026) */
+const PLANS = [
+ {price:25000, en:['Starter','For new shops and home businesses getting started.',['Instagram account management','10 posts a month (8 designs + 2 reels)','Captions & hashtags written for you','Profile, bio & highlight covers set up','Replies to comments & DMs on weekdays','Monthly performance report']],
+  ar:['البداية','للمتاجر الجديدة والمشاريع المنزلية في بدايتها.',['إدارة حساب إنستغرام','10 منشورات شهريًا (8 تصاميم وريلزان)','كتابة التعليقات والوسوم','تجهيز الملف الشخصي والنبذة وأغلفة الهايلايت','الرد على التعليقات والرسائل في أيام العمل','تقرير أداء شهري']]},
+ {price:45000, featured:true, en:['Growth','For growing brands ready to sell online.',['Instagram, Facebook & TikTok','16 posts a month, including 6 reels','12 stories a month','Meta ads set up & managed','Product catalog, up to 30 items','Mini brand kit: colours, fonts, templates','Report every two weeks']],
+  ar:['النمو','للعلامات النامية الجاهزة للبيع أونلاين.',['إنستغرام وفيسبوك وتيك توك','16 منشورًا شهريًا منها 6 ريلز','12 ستوري شهريًا','إعداد وإدارة إعلانات ميتا','كتالوج منتجات حتى 30 منتجًا','هوية مصغّرة: ألوان وخطوط وقوالب','تقرير كل أسبوعين']]},
+ {price:75000, en:['Brand Pro','For businesses that want a complete brand.',['Up to 4 platforms','24 posts a month, including 10 reels','Full brand identity: logo, colours, guidelines','Catalog up to 100 items + WhatsApp catalog','Meta & TikTok ads managed','Product photo retouching','Monthly strategy call']],
+  ar:['العلامة الاحترافية','للأعمال التي تريد هوية متكاملة.',['حتى 4 منصات','24 منشورًا شهريًا منها 10 ريلز','هوية كاملة: شعار وألوان ودليل استخدام','كتالوج حتى 100 منتج وكتالوج واتساب','إدارة إعلانات ميتا وتيك توك','تحسين صور المنتجات','مكالمة استراتيجية شهرية']]}
+];
+const inr = n => `₹${n.toLocaleString('en-IN')}`;
+const ADDONS = [
+ {p:35000, en:'Brand identity kit', ar:'حزمة الهوية البصرية'},
+ {p:15000, en:'Catalog setup, 50 items', ar:'إعداد كتالوج، 50 منتجًا'},
+ {p:4500, en:'Extra reel', ar:'ريل إضافي'}
+];
+
 const CMP = [
  {en:'Films',ar:'الأفلام',v:[{en:'1',ar:'1'},{en:'5',ar:'5'},{en:'10 a month',ar:'10 شهريًا'}]},
  {en:'AI visuals + original music',ar:'صور ذكاء اصطناعي وموسيقى أصلية',v:[true,true,true]},
@@ -1337,6 +1353,14 @@ function svcList() {
     return `<div class="acc-item"><h2 style="margin:0"><button class="acc-btn" id="svcb${i}" data-act="svc" data-i="${i}" aria-expanded="${o}"${o ? ` aria-controls="svcp${i}"` : ''}><span class="mono acc" style="font-size:13px">0${i + 1}</span><span class="acc-t">${x[L][0]}</span><span class="ibtn" aria-hidden="true">${ic(o ? 'minus' : 'plus')}</span></button></h2>${o ? `<div class="acc-panel" id="svcp${i}" role="region" aria-labelledby="svcb${i}"><div style="display:flex;flex-direction:column;gap:22px"><p>${x[L][1]}</p><div><span class="eyebrow" style="color:var(--m3)">${t.deliver}</span><div class="chips" style="margin-top:12px">${x[L][2].map(d => `<span class="tag">${d}</span>`).join('')}</div></div><div class="kv"><span>${t.timeline}</span>${x[L][3]}</div><div class="row"><a class="btn btn-light btn-sm" href="${href('contact')}">${t.discuss} ${arrow()}</a><a class="link" href="${href('work')}">${t.seeCase} ${arrow()}</a></div></div><div>${svcViz(i, 'wide')}</div></div>` : ''}</div>`;
   }).join('') + '<div style="border-top:1px solid var(--line2)"></div>';
 }
+function planCard(x) {
+  const t = tt(), L = S.lang, feat = !!x.featured, wa = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t.planWa(x.en[0]))}`;
+  return `<article data-spot class="tier rv${feat ? ' feat' : ''}"><div class="tier-h"><b>${x[L][0]}</b>${feat ? `<span class="badge">${t.mostChosen}</span>` : ''}</div><div><div class="price-row"><bdi class="price" dir="ltr">${inr(x.price)}</bdi><span class="muted" style="font-size:14px">${t.perMo}</span></div><span class="dim" style="font-size:13px">${x[L][1]}</span></div><ul class="ticks">${x[L][2].map(d => `<li>${ic('check')}<span>${d}</span></li>`).join('')}</ul><a class="btn ${feat ? 'btn-light' : 'btn-ghost'}" href="${wa}" target="_blank" rel="noopener">${ic('whatsapp')}${t.choose} ${x[L][0]}</a></article>`;
+}
+function plansBlock() {
+  const t = tt(), L = S.lang;
+  return `<section class="wrap sec" id="plans" aria-labelledby="plansT"><div style="display:flex;flex-direction:column;gap:14px;margin-bottom:32px"><span class="eyebrow">${t.plansEyebrow}</span><h2 class="h2" id="plansT">${t.plansTitle}</h2><p class="lead">${t.plansSub}</p></div><div class="tiers">${PLANS.map(planCard).join('')}</div><div class="card rv" style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline"><span class="eyebrow">${t.addonsTitle}</span>${ADDONS.map(a => `<span>${a[L]} · <b><bdi dir="ltr">${inr(a.p)}</bdi></b></span>`).join('')}</div><p class="note" style="margin-top:20px">${t.plansNote}</p></section>`;
+}
 function tierCard(x, i) {
   const t = tt(), L = S.lang, feat = !!x.featured;
   return `<article data-spot class="tier rv${feat ? ' feat' : ''}"><div class="tier-h"><b>${x[L][0]}</b>${feat ? `<span class="badge">${t.mostChosen}</span>` : ''}</div><div><span class="dim" style="font-size:13px;min-height:20px;display:block">${x.from ? t.from : ''}</span><div class="price-row"><bdi class="price" data-i="${i}">${priceText(tierPrice(i))}</bdi><span class="muted" style="font-size:14px">${x.unit ? x.unit[L] : t.perMo}</span></div><span class="dim" style="font-size:13px">${x[L][1]}</span></div><ul class="ticks">${x[L][2].map(d => `<li>${ic('check')}<span>${d}</span></li>`).join('')}</ul><a class="btn ${feat ? 'btn-light' : 'btn-ghost'}" href="${href('contact')}" data-act="choose" data-i="${i}">${t.choose} ${x[L][0]}</a></article>`;
@@ -1348,7 +1372,7 @@ function vPricing() {
   const table = `<table class="cmp"><caption class="sr">${t.cmpTitle}</caption><thead><tr><th scope="col">${t.feature}</th>${TIERS.map((x, i) => `<th scope="col"${i === 1 ? ' class="hl"' : ''}>${x[L][0]}</th>`).join('')}</tr></thead><tbody>${CMP.map(r => `<tr><td>${r[L]}</td>${r.v.map((v, i) => `<td${i === 1 ? ' class="hl"' : ''}>${cell(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   return pageHead(t.priceEyebrow, t.priceTitle, t.priceSub) +
     `<section class="wrap tiers">${TIERS.map(tierCard).join('')}</section><p class="wrap note" style="margin-top:24px">${t.vat}</p>
-     <section class="wrap sec" aria-labelledby="cmpT"><h2 class="h2" id="cmpT" style="margin-bottom:32px">${t.cmpTitle}</h2><div class="cmp-wrap rv">${table}</div></section>` + vFaq() + band();
+     <section class="wrap sec" aria-labelledby="cmpT"><h2 class="h2" id="cmpT" style="margin-bottom:32px">${t.cmpTitle}</h2><div class="cmp-wrap rv">${table}</div></section>` + plansBlock() + vFaq() + band();
 }
 function vWork() {
   const t = tt();
@@ -1389,7 +1413,7 @@ function vArticle(i) {
 function vContact() {
   const t = tt(), tel = CONFIG.phone.replace(/[^\d+]/g, '');
   return `<section class="wrap contact"><div style="display:flex;flex-direction:column;gap:24px"><span class="eyebrow">${t.contactEyebrow}</span><h1 class="h1">${t.contactTitle}</h1><p class="lead">${t.contactSub}</p>
-  <div class="cinfo"><span>${ic('pin')}${t.office}</span><a href="mailto:${CONFIG.email}">${ic('mail')}<bdi>${CONFIG.email}</bdi></a>${CONFIG.phone ? `<a href="tel:${tel}">${ic('phone')}<bdi dir="ltr">${CONFIG.phone}</bdi></a>` : ''}<a href="${waLink()}" target="_blank" rel="noopener">${ic('whatsapp')}${t.orWa}</a><span class="dim">${ic('clock')}${t.hours}</span></div>
+  <div class="cinfo"><span>${ic('pin')}${t.office}</span>${CONFIG.email ? `<a href="mailto:${CONFIG.email}">${ic('mail')}<bdi>${CONFIG.email}</bdi></a>` : ''}${CONFIG.phone ? `<a href="tel:${tel}">${ic('phone')}<bdi dir="ltr">${CONFIG.phone}</bdi></a>` : ''}<a href="${waLink()}" target="_blank" rel="noopener">${ic('whatsapp')}${t.orWa}</a><span class="dim">${ic('clock')}${t.hours}</span></div>
   <div class="mapcard rv" aria-hidden="true">${mapSvg()}</div></div>
   <div class="formcard" id="formCard">${formHTML()}</div></section>`;
 }
@@ -1495,8 +1519,9 @@ async function formNext() {
   if (CONFIG.formEndpoint) {
     try { const r = await fetch(CONFIG.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload) }); ok = r.ok; } catch (err) { ok = false; }
   } else {
-    const body = Object.entries(payload).map(([k, v]) => `${k}: ${v}`).join('\n');
-    location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('New project request: ' + payload.name)}&body=${encodeURIComponent(body)}`;
+    const body = 'New project request\n' + Object.entries(payload).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n');
+    if (CONFIG.email) location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('New project request: ' + payload.name)}&body=${encodeURIComponent(body)}`;
+    else { const w = window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(body)}`, '_blank', 'noopener'); if (!w) location.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(body)}`; }
   }
   f.sending = false;
   if (ok) { f.sent = true; renderForm(); const d = $('#formCard .done'); if (d) { d.setAttribute('tabindex', '-1'); d.focus(); } }
@@ -1513,13 +1538,14 @@ function renderShell() {
   $('#menuDlg').innerHTML = `<div class="menu-in"><div class="menu-top"><a class="logo" href="${href()}" dir="ltr"><b>WAHJORA</b><span>DIGITAL</span></a><button class="ibtn" data-act="menu-close" aria-label="${t.close}">${ic('close')}</button></div><nav class="menu-links" aria-label="${t.mainNav}"><a href="${href()}" data-nav="home">${t.nav.home}</a>${PAGES.map(p => `<a href="${href(p)}" data-nav="${p}">${t.nav[p]}</a>`).join('')}</nav><div class="menu-foot">${langSeg}<a class="btn btn-grad btn-lg" href="${href('contact')}">${t.bookCall} ${arrow()}</a><a class="btn btn-ghost btn-lg" href="${waLink()}" target="_blank" rel="noopener">${ic('whatsapp')}${t.whatsapp}</a></div></div>`;
   const soc = Object.entries(CONFIG.socials).map(([k, u]) => `<a class="ibtn" href="${u}" target="_blank" rel="noopener" aria-label="${k[0].toUpperCase() + k.slice(1)}">${ic(k)}</a>`).join('');
   $('#ftr').innerHTML = `<div class="ftr-top"><div><span class="h3">${t.newsTitle}</span><div id="newsBox">${newsHTML()}</div></div>
-  <div class="ftr-cols"><nav aria-label="${t.mainNav}">${PAGES.map(p => `<a href="${href(p)}">${t.nav[p]}</a>`).join('')}</nav><div><span class="mono dim" style="font-size:12px">${t.reach}</span><a href="mailto:${CONFIG.email}"><bdi>${CONFIG.email}</bdi></a>${CONFIG.phone ? `<a href="tel:${CONFIG.phone.replace(/[^\d+]/g, '')}"><bdi dir="ltr">${CONFIG.phone}</bdi></a>` : ''}<a href="${waLink()}" target="_blank" rel="noopener">${t.whatsapp}</a></div><div><span class="mono dim" style="font-size:12px">${t.follow}</span><div class="soc" style="margin-top:8px">${soc}</div></div></div></div>
+  <div class="ftr-cols"><nav aria-label="${t.mainNav}">${PAGES.map(p => `<a href="${href(p)}">${t.nav[p]}</a>`).join('')}</nav><div><span class="mono dim" style="font-size:12px">${t.reach}</span>${CONFIG.email ? `<a href="mailto:${CONFIG.email}"><bdi>${CONFIG.email}</bdi></a>` : ''}${CONFIG.phone ? `<a href="tel:${CONFIG.phone.replace(/[^\d+]/g, '')}"><bdi dir="ltr">${CONFIG.phone}</bdi></a>` : ''}<a href="${waLink()}" target="_blank" rel="noopener">${t.whatsapp}</a></div><div><span class="mono dim" style="font-size:12px">${t.follow}</span><div class="soc" style="margin-top:8px">${soc}</div></div></div></div>
   <div class="ftr-bot"><span>${t.copyright}</span><span>${t.office}</span></div>`;
   $('#mbar').innerHTML = `<a class="btn btn-light" href="${href('contact')}">${t.bookCall}</a><a class="btn btn-ghost" href="${waLink()}" target="_blank" rel="noopener">${ic('whatsapp')}${t.whatsapp}</a>`;
   renderFab();
 }
 function newsHTML() {
   const t = tt();
+  if (!CONFIG.newsletterEndpoint) return `<a class="btn btn-ghost btn-sm" style="margin-top:12px" href="${CONFIG.socials.instagram}" target="_blank" rel="noopener">${ic('instagram')}<bdi dir="ltr">${t.igCta}</bdi></a>`;
   if (S.news.done) return `<span role="status" style="color:var(--ok);font-weight:500">${t.subscribed}</span>`;
   return `<form class="news" data-form="news" novalidate><input class="inp" id="newsIn" type="email" dir="ltr" aria-label="Email" placeholder="you@company.ae" autocomplete="email" aria-describedby="newsErr"><button class="btn btn-light btn-sm" type="submit">${t.subscribe}</button></form><span class="ferr" id="newsErr" role="alert"></span>`;
 }
@@ -1595,13 +1621,15 @@ function localReply(q) {
   const s = ' ' + q.toLowerCase().replace(/[؟?!.,،:;"'()]/g, ' ').replace(/\s+/g, ' ') + ' ';
   const has = (...ws) => ws.some(w => /^[a-z&\- ]+$/.test(w) ? new RegExp('(^|[^a-z])' + w.replace(/[&-]/g, '\\$&') + '([^a-z]|$)').test(s) : s.includes(w));
   const R = (en, ar, tag = '') => (L === 'ar' ? ar : en) + (tag ? ` [[go:${tag}]]` : '');
-  const vatEn = ' Prices exclude 5% VAT, and ad spend is billed separately at cost.';
-  const vatAr = ' الأسعار لا تشمل ضريبة القيمة المضافة 5%، والإنفاق الإعلاني يُحتسب منفصلًا بالتكلفة الفعلية.';
+  const vatEn = ' Ad spend, if you run ads, is paid by you directly to the platform.';
+  const vatAr = ' إن كنت تدير إعلانات، تدفع ميزانيتها مباشرة للمنصة.';
   const tier = i => { const x = TIERS[i]; return L === 'en' ? `${x.en[0]} is AED ${fmt(x.price)} ${x.unit.en.replace('/ ','per ')} and includes ${x.en[2].join(', ').toLowerCase()}.` : `${x.ar[0]} بسعر ${fmt(x.price)} درهم ${x.ar ? x.unit.ar : ''} ويشمل: ${x.ar[2].join('، ')}.`; };
   const faq = i => FAQ[i][L][1];
   const waNum = '+' + CONFIG.whatsapp;
 
   if (has('pack', 'launch pack', 'باقة الإطلاق')) return R(tier(1), tier(1), 'pricing');
+  if (has('account', 'manage my', 'management', 'subscription', 'monthly plan', 'monthly plans', 'إدارة', 'اشتراك', 'خطة شهرية', 'الخطط الشهرية'))
+    return R('We also run whole accounts every month: Starter ₹25,000, Growth ₹45,000 and Brand Pro ₹75,000 a month, covering posts, reels, catalogs, brand identity and ads. No setup fee, cancel anytime.', 'ندير الحسابات بالكامل شهريًا أيضًا: البداية ₹25,000، والنمو ₹45,000، والعلامة الاحترافية ₹75,000 شهريًا، وتشمل المنشورات والريلز والكتالوج والهوية والإعلانات. بلا رسوم إعداد، وإلغاء في أي وقت.', 'pricing');
   if (has('always-on', 'always on', 'monthly', 'حضور دائم', 'شهري')) return R(tier(2), tier(2), 'pricing');
   if (has('single', 'one film', 'فيلم واحد')) return R(tier(0), tier(0), 'pricing');
   if (has('book', 'call', 'meeting', 'contact', 'talk to', 'speak', 'quote', 'proposal', 'consultation', 'start a project', 'get started', 'احجز', 'حجز مكالمة', 'مكالمة', 'تواصل', 'اتصل', 'موعد', 'عرض سعر', 'استشارة'))
@@ -1617,8 +1645,8 @@ function localReply(q) {
     }
   }
   if (has('price', 'prices', 'pricing', 'cost', 'costs', 'how much', 'package', 'packages', 'plan', 'plans', 'retainer', 'fee', 'fees', 'budget', 'سعر', 'أسعار', 'الأسعار', 'تكلفة', ' كم ', 'باقة', 'باقات', 'الباقات', 'ميزانية'))
-    return R('A single AI film is AED 249, a Launch pack of five is AED 999, and Always-on (ten films a month) is AED 1,799 a month. No long contracts.',
-      'الفيلم الواحد بـ249 درهمًا، وباقة الإطلاق (خمسة أفلام) بـ999 درهمًا، والحضور الدائم (عشرة أفلام شهريًا) بـ1,799 درهمًا شهريًا. بلا عقود طويلة.', 'pricing');
+    return R('A single AI film is AED 249, a Launch pack of five is AED 999, and Always-on (ten films a month) is AED 1,799 a month. If you want us to run your whole account, monthly plans start at ₹25,000. No long contracts.',
+      'الفيلم الواحد بـ249 درهمًا، وباقة الإطلاق (خمسة أفلام) بـ999 درهمًا، والحضور الدائم (عشرة أفلام شهريًا) بـ1,799 درهمًا شهريًا. وإن أردت أن ندير حسابك بالكامل، تبدأ الخطط الشهرية من ₹25,000. بلا عقود طويلة.', 'pricing');
   const svcKw = [[5, ['website', 'websites', 'site', 'web', '3d', 'landing', 'menu', 'موقع', 'مواقع', 'ثلاثي']], [4, ['ai film', 'ai films', 'ai ad', 'ai video', 'film', 'films', 'gemini', 'veo', 'ذكاء اصطناعي', 'فيلم', 'أفلام']], [3, ['influencer', 'influencers', 'creator', 'creators', 'ugc', 'مؤثر', 'مؤثرين', 'المؤثرين', 'صناع', 'صنّاع']], [6, ['community', 'comments', 'replies', 'dm', 'dms', 'moderation', 'مجتمع', 'المجتمع', 'تعليقات', 'ردود']], [2, ['ads', 'ad', 'paid', 'advertising', 'campaign', 'campaigns', 'leads', 'إعلان', 'إعلانات', 'ممولة', 'حملة', 'حملات']], [1, ['content', 'reel', 'reels', 'video', 'videos', 'shoot', 'photo', 'photography', 'copy', 'محتوى', 'المحتوى', 'تصوير', 'فيديو', 'ريلز']], [0, ['strategy', 'audit', 'roadmap', 'استراتيجية', 'خطة', 'تدقيق']]];
   for (const [i, kws] of svcKw) {
     if (has(...kws)) {

@@ -39,7 +39,7 @@ All in the first `<script>` block of `index.html`:
   - `STATS` (120+ brands, 4.1M, AED 38, 7 days) and the hero trust badges (Meta / TikTok partner) in `T.en.trust` / `T.ar.trust`.
   - `CASES`, `TEAM`, `POSTS`, `TIERS`, `CMP` — case studies, team, articles, prices.
   - `BENCH` — the ROI estimator's CPM / CTR / conversion benchmarks per industry. Tune to your own campaign data.
-- Domain: replace `https://wahjora.ae/` in the `<head>` (canonical, hreflang, Open Graph, JSON-LD).
+- Domain: replace `https://adminbbk.github.io/wahjora-digital/` in the `<head>` (canonical, hreflang, Open Graph, JSON-LD).
 
 ## Real AI chat (optional)
 
